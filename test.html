@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+.container{
+    border: 2px solid;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-areas: 
+    "header header"
+    "sidebar content"
+    "footer footer";
+}
+.header{
+    border: 2px solid;
+}
+.sidebar{
+    border: 2px solid;
+}
+.content{
+    border: 2px solid;
+}
+.footer{
+    border: 2px solid;
+}
+</style>
+</head>
+<body>
+    
+    <div class="container">
+        <div class="header">header</div>
+        <div class="sidebar">sidebar</div>
+        <div class="content">content</div>
+        <div class="footer">footer</div>
+    </div>
+
+</body>
+</html>

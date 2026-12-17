@@ -1,0 +1,139 @@
+Task 1: Background Color Changer (Solution)
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 1 Solution</title>
+</head>
+<body>
+
+    <button id="colorBtn">Change Background</button>
+
+    <script>
+        let btn = document.getElementById('colorBtn');
+        
+        btn.addEventListener('click', function() {
+            // Background color ko light blue ya yellow kar dein
+            document.body.style.backgroundColor = "lightblue";
+        });
+    </script>
+</body>
+</html>
+Task 2: Text Size Toggle (Solution)
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 2 Solution</title>
+</head>
+<body>
+
+    <p id="myText">This is a simple paragraph.</p>
+    <button id="sizeBtn">Make it Big</button>
+
+    <script>
+        let sizeBtn = document.getElementById('sizeBtn');
+        let myText = document.getElementById('myText');
+
+        sizeBtn.addEventListener('click', function() {
+            // Check karein ke current font size kya hai
+            if (myText.style.fontSize === "24px") {
+                myText.style.fontSize = "16px"; // Wapas normal
+                sizeBtn.innerHTML = "Make it Big";
+            } else {
+                myText.style.fontSize = "24px"; // Bara kar dein
+                sizeBtn.innerHTML = "Make it Small";
+            }
+        });
+    </script>
+</body>
+</html>
+Task 3: Simple Counter App (Solution)
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 Solution</title>
+</head>
+<body>
+
+    <h1 id="counter">0</h1>
+    <button id="incBtn">+</button>
+    <button id="decBtn">-</button>
+
+    <script>
+        let counterDisplay = document.getElementById('counter');
+        let incBtn = document.getElementById('incBtn');
+        let decBtn = document.getElementById('decBtn');
+
+        // Plus button ke liye
+        incBtn.addEventListener('click', function() {
+            let currentValue = parseInt(counterDisplay.innerHTML);
+            counterDisplay.innerHTML = currentValue + 1;
+        });
+
+        // Minus button ke liye
+        decBtn.addEventListener('click', function() {
+            let currentValue = parseInt(counterDisplay.innerHTML);
+            counterDisplay.innerHTML = currentValue - 1;
+        });
+    </script>
+</body>
+</html>
+Task 4: Password Show / Hide Toggle (Solution)
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 4 Solution</title>
+</head>
+<body>
+
+    <input type="password" id="passInput" placeholder="Enter password">
+    <button id="showBtn">Show</button>
+
+    <script>
+        let passInput = document.getElementById('passInput');
+        let showBtn = document.getElementById('showBtn');
+
+        showBtn.addEventListener('click', function() {
+            if (passInput.type === "password") {
+                passInput.type = "text"; // Password dikhane ke liye
+                showBtn.innerHTML = "Hide";
+            } else {
+                passInput.type = "password"; // Wapas chupane ke liye
+                showBtn.innerHTML = "Show";
+            }
+        });
+    </script>
+</body>
+</html>
+Task 5: Image Switcher (Solution)
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 5 Solution</title>
+</head>
+<body>
+
+    <img id="myImage" src="https://via.placeholder.com/200" width="200">
+    <br>
+    <button id="imgBtn">Next Image</button>
+
+    <script>
+        let myImage = document.getElementById('myImage');
+        let imgBtn = document.getElementById('imgBtn');
+
+        imgBtn.addEventListener('click', function() {
+            // Click karne par image ka source change ho jaye ga
+            myImage.src = "https://picsum.photos/200";
+        });
+    </script>
+</body>
+</html>

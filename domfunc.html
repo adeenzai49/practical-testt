@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #changestate{
+
+            background-color: aquamarine;
+            border: 2px solid black;
+            border-radius: 30px;
+        }
+
+        #changestate:hover{
+            color: rgb(0, 1, 71);
+            font-size: 30px;
+            background-color: cadetblue;
+            transition: 2s;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text">hello guyzz</h1>
+
+    <button type="button" id="changestate" value="0" onclick="change()">change</button>
+
+<script>
+
+    function change(){
+
+        let test = document.getElementById('changestate');
+
+        let currentvalue = test.value;
+        console.log(test.value);
+
+        if(currentvalue == '0'){
+
+            let text1 = document.getElementById('text').innerHTML = "kese hain aap";
+            
+            test.value = "1";
+        }else{
+            let text1 = document.getElementById('text').innerHTML = "hello guyzz";
+            
+            test.value = "0";
+            
+        }
+
+    }
+
+    
+</script>
+
+
+</body>
+</html>

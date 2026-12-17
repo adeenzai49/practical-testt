@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- TASK 1 -->
+
+   <h1 id="heading">aptech</h1>
+   <button id="btn">click me</button>
+
+   <script>
+    document.getElementById('btn').addEventListener('click',function(){
+
+        document.getElementById('heading').style.backgroundColor = "red";
+
+    });
+
+    </script>
+
+    <!-- // task 2 -->
+    
+    
+    <h1 id="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi a voluptatibus perspiciatis totam, corporis ipsum magni id officia ipsa aliquam possimus nulla ullam quas ea corrupti! Sapiente alias vero at.</h1>
+
+    <button id="changestate"value="0" onclick="changetext()">press</button>
+
+    <script>
+        function changetext(){
+            let test = document.getElementById("changestate");
+            let currentvalue = test.value;
+
+            if(currentvalue == "0"){
+                let text1 = document.getElementById("text").style.fontSize="60px";
+                test.value="1";
+            } else {
+                let text1 = document.getElementById("text").style.fontSize="30px";;
+                test.value="0";
+            }
+
+         }
+    </script>
+
+    <!-- TASK 3 -->
+
+    <h1 id="number">0</h1>
+    <button id="plus">+</button>
+    <button id="minus">-</button>
+
+    <script>
+        let counterDisplay = document.getElementById('number');
+        let plus = document.getElementById('plus');
+        let minus = document.getElementById('minus');
+
+   
+        plus.addEventListener('click', function() {
+            let currentValue = parseInt(counterDisplay.innerHTML);
+            counterDisplay.innerHTML = currentValue + 1;
+        });
+
+        
+        minus.addEventListener('click', function() {
+            let currentValue = parseInt(counterDisplay.innerHTML);
+            counterDisplay.innerHTML = currentValue - 1;
+        });
+    </script>
+</body>
+</html>

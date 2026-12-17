@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .off{
+
+            height: 330px;
+            /* width: 200px; */
+            position: relative;
+            top: 30px;
+            /* left: 175px; */
+
+        }
+
+        .On{
+            height: 270px;
+            /* width: 270px; */
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <img class="off" src="./off_bulb-removebg-preview.png" alt="">
+    <img class="On" src="./116581-removebg-preview.png" alt="">
+
+    <button class="btn">off</button>
+    <button class="btn">On</button>
+
+
+    <script>
+         document.getElementsByClassName("btn")[0].addEventListener("click" , function(){
+            document.querySelector("img").classList.toggle("off");
+        });
+
+        document.getElementsByClassName("btn")[1].addEventListener("click" , function(){
+            document.querySelector("img").classList.toggle("On");
+        });
+
+    </script>
+</body>
+</html>

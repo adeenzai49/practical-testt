@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .element{
+            color: crimson;
+            background-color: darkred;
+            font-size: 30px;
+            font-family: cursive;
+            font-weight: 600;
+            text-decoration: overline;
+            border: 2px solid crimson;
+            border-radius: 20px;
+            padding: 7px;
+        }
+
+        #task{
+            text-align: center;
+            text-decoration: underline;
+            background-color: khaki;
+        }
+    </style>
+</head>
+<body>
+    <p id="test">aptech learning latifabad</p>
+    <button class="btn">add class</button>
+    <button class="btn">remove class</button>
+    <button class="btn">add id</button>
+    <button class="btn">toggle class</button>
+
+    <script>
+        document.getElementsByClassName("btn")[0].addEventListener("click" , function(){
+            document.querySelector("p").classList.add("element");
+        });
+
+
+
+        document.getElementsByClassName("btn")[1].addEventListener("click" , function(){
+            document.querySelector("p").classList.remove("element");
+        });
+
+
+
+        document.getElementsByClassName("btn")[2].addEventListener("click" , function(){
+            document.querySelector("p").id = "task";
+        });
+
+
+
+        document.getElementsByClassName("btn")[3].addEventListener("click" , function(){
+            document.querySelector("p").classList.toggle("element");
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let IsVip=true;
+        let bill=40;
+
+        if(IsVip==true && bill>=50){
+            console.log("A customer is vip");
+        }else{
+            console.log("A customer is not vip");
+        }
+
+        let notvip=true;
+        let bill2=100;
+        let havepromocode=true;
+
+        if(notvip==true || bill2>=100 || havepromocode==true){
+            console.log("A customer is not vip");
+        }else{
+            console.log("A customer have free shipping on $100 or above purchase");
+        }
+
+    </script>
+</body>
+</html>

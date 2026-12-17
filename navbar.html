@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+
+    <style>
+
+*{
+    padding: o;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* body{ */
+ /* background-color: black; */
+/* } */
+.header{
+    height:90px;
+    /* border: 2px solid; */
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+    background-color:transparent;
+    opacity: 0.9;
+    font-family: "Noto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    /* box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset; */
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.logo{
+    width: 100px;
+}
+.logo img{
+    width: 100%;
+}
+.header ul{
+    display: flex;
+    list-style: none;
+    /* position: sticky; */
+}
+.header ul li{
+    padding: 5px 10px;
+    color: rgb(255, 255, 254);
+    font-size: 20px;
+    font-weight: 600;
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    background-color: rgb(29, 28, 28);
+    /* justify-content: space-between; */
+    margin-left: 10px;
+}
+.header ul li:hover{
+    text-decoration: overline;
+    background-color: black;
+    color: rgb(255, 169, 9);
+    border-radius: 10px;
+}
+.btn button{
+    border: 3px solid;
+    padding: 5px 10px;
+    font-size: 15px;
+    background-color: transparent;
+    border-radius: 10px;
+    color: rgb(255, 169, 9);
+    font-weight: 600;
+    font-size: 20px;
+    background-color: rgb(29, 28, 28);
+}
+.btn button:hover{
+    text-decoration: overline;
+       background-color: black;
+    color: rgb(255, 169, 9);
+}
+.main{
+height: 550px;
+position: absolute;
+z-index: -1;
+width: 100%;
+}
+.main img{
+    height: 100%;
+    width: 100%;
+}
+.text{
+    position: relative;
+    top: 200px;
+    color: white;
+    text-align: center;
+      font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+
+}
+.text p{
+    position: relative;
+    margin: 30px;
+      font-family: "Noto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    
+}
+.text p{
+    font-size: 20px;
+}
+.text h1{
+    /* color: rgb(221, 221, 221); */
+    color: rgb(226, 150, 9);
+    font-size: 60px;
+}
+.text button{
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.text button:hover{
+background-color: black;
+color: white;
+}
+.card-element{
+    transition: transform 3s;
+}
+.card-element:hover{
+    
+    transform: rotate(90deg);
+}
+.card{
+    border: 2px solid;
+    width: 300px;
+    height: 500px;
+    border-radius: 30px;
+    position: relative;
+    top: 500px;
+}
+.card .image{
+    width: 100px;
+    height: 200px;
+    margin-left: 30%;
+    align-items: center;
+    display: flex;
+}
+.card h1{
+    margin-left: 14%;
+    margin-top: 50px;
+}
+/* .card .image img{
+    width: 100%;
+    height: 200px;
+    width: 200px;
+    margin-left: -40%;
+} */
+.card .image img{
+    /* width: 100%; */
+    height: 200px;
+    width: 200px;
+    margin-left: -40%;
+}
+.image2 img{
+    width: 300px;
+    margin-top: -50px;
+}
+.card-element{
+    display: flex;
+    justify-content:space-around;
+}
+/* .such{
+    display: flex;
+    position: relative;
+    top: 2000px;
+} */
+ .image{
+    width: 100px;
+ }
+ .image img{
+    width: 100%;
+ }
+ .link ul{
+    /* border: 2px solid; */
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    width: 200px;
+    top: 63px;
+    background-color: grey;
+ }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+<div class="logo">
+    <img src="./OIP-removebg-preview.png" alt="">
+</div>
+
+<ul>
+    <li><a href="">Home</a></li>
+
+    <li class="link">
+        <a href="">Product</a>
+    
+        <ul>
+            <li>product 1</li>
+            <li>product 1</li>
+            <li>product 1</li>
+            
+        </ul>
+
+
+
+    </li>
+
+        <li><a href="">About Us</a></li>
+        <li><a href="">Contact Us</a></li>
+    </ul>
+    
+<div class="btn">
+    <button>Sign In</button>
+    <button>login</button>
+</div>
+
+    </div>
+<div class="main">
+    <img src="./pngtree-advertising-restaurant-menu-with-fast-food-images-through-online-banners-social-picture-image_15837895.jpg" alt="">
+</div>
+<div class="text">
+    <h1>Craving Munch Corner</h1>
+
+    <p>Crave it. Love it. Come back for seconds.<br>Food that makes you say wow.</p>
+
+    <button>Order Now</button>
+</div>
+
+<div class="card-element">
+
+<div class="card">
+
+    <div class="image">
+        <img src="./adeen_png-removebg-preview.png" alt="">
+    </div>
+
+    <h1>{Food Delivery}</h1>
+
+    <!-- <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga ratione iusto, repudiandae quae accusamus at natus! Ipsam quisquam nisi corporis.</p> -->
+</div>
+<div class="card">
+
+    <div class="image">
+        <img src="./food order 2.jpg" alt="">
+    </div>
+
+    <h1>{Food ordering}</h1>
+
+    <!-- <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga ratione iusto, repudiandae quae accusamus at natus! Ipsam quisquam nisi corporis.</p> -->
+</div>
+<div class="card">
+
+    <div class="image2">
+        <img src="./food_order-removebg-preview.png" alt="">
+    </div>
+
+    <h2 style="font-size: 32px; margin-left: 6%; margin-top: -5px;">{Catering services}</h2>
+
+    <!-- <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga ratione iusto, repudiandae quae accusamus at natus! Ipsam quisquam nisi corporis.</p> -->
+</div>
+
+
+
+
+</div>
+
+</body>
+</html>
